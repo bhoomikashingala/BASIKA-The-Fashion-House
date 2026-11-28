@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1036829862182",
+    "project_id": "cupful-canvas-firebase",
+    "storage_bucket": "cupful-canvas-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036829862182:android:c36c7a0bdefbb74d4779e7",
+        "android_client_info": {
+          "package_name": "com.example.basika"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHZOG5buvGIjThCfJlU68l-IVORUnm4G4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036829862182:android:564eac47d0d559d94779e7",
+        "android_client_info": {
+          "package_name": "com.example.cupful_canvas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHZOG5buvGIjThCfJlU68l-IVORUnm4G4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
